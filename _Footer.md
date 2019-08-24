@@ -1,0 +1,1 @@
+[ともすた](http:yahoo.co.jp)
